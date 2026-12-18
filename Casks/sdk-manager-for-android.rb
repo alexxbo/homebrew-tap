@@ -8,7 +8,7 @@ cask "sdk-manager-for-android" do
   homepage "https://github.com/alexxbo/sdk-manager-for-android"
 
   depends_on cask: "android-cli"
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "SDK Manager for Android.app"
 
