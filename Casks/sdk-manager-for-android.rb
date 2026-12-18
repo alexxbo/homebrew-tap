@@ -1,6 +1,6 @@
 cask "sdk-manager-for-android" do
-  version "1.0.0-alpha.1"
-  sha256 "f4f93ec19c1fcd6d974fbd673103f167806b5a6bfdd104b2d2a55a6edf5f2111"
+  version "1.0.0-alpha.2"
+  sha256 "3295447308360dd5e71e626f7e56ca8a363634d795e28aa75c29d2032804eb9c"
 
   url "https://github.com/alexxbo/sdk-manager-for-android/releases/download/v#{version}/SDK-Manager-for-Android-#{version}.dmg"
   name "SDK Manager for Android"
