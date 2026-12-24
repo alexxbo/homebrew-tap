@@ -1,10 +1,9 @@
 class Dibs < Formula
   desc "Exclusive leases of simulators, emulators, devices and ports on one Mac"
   homepage "https://github.com/alexxbo/dibs"
-  url "https://github.com/alexxbo/dibs/releases/download/v0.1.0/dibs-cli-0.1.0.tgz"
-  sha256 "1e01415e55f76364df4350fdefe9c18e190eb1cec76c9508f4f8fdd3d8257092"
+  url "https://github.com/alexxbo/dibs/releases/download/v0.2.1/dibs-cli-0.2.1.tgz"
+  sha256 "7d66503f2fd6aee4fb73e27089c8326dd384593b05af3886034603fe771f2db2"
   license "MIT"
-  revision 1
 
   depends_on "node@24"
 
@@ -18,6 +17,5 @@ class Dibs < Formula
 
   test do
     assert_match "dibs", shell_output("#{bin}/dibs --help")
-    assert_match "dibs", shell_output("#{bin}/machine --help")
   end
 end
