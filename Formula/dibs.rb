@@ -1,8 +1,8 @@
 class Dibs < Formula
   desc "Exclusive leases of simulators, emulators, devices and ports on one Mac"
   homepage "https://github.com/alexxbo/dibs"
-  url "https://github.com/alexxbo/dibs/releases/download/v0.2.2/dibs-cli-0.2.2.tgz"
-  sha256 "25d4fd56d18b5b482ee9c704373e67847503f5f5386945775aa1d731a34269c8"
+  url "https://github.com/alexxbo/dibs/releases/download/v0.3.0/dibs-cli-0.3.0.tgz"
+  sha256 "0ff4fa10a5b78f51a8d81327d513ad2e36ffcda6998e534c52116ea9492ebd24"
   license "MIT"
 
   depends_on "node@24"
