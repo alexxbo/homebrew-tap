@@ -1,8 +1,8 @@
 class Dibs < Formula
   desc "Keep coding agents on one Mac off the same simulator, emulator or port"
   homepage "https://github.com/alexxbo/dibs"
-  url "https://github.com/alexxbo/dibs/releases/download/v0.4.1/dibs-cli-0.4.1.tgz"
-  sha256 "bfd3bdf959d80c42b479c712d9e52ed8fdcf7e8789c394196db0c6c64e2445c2"
+  url "https://github.com/alexxbo/dibs/releases/download/v0.4.2/dibs-cli-0.4.2.tgz"
+  sha256 "650e95f882c02a3a8c4e9d17496a97af9fb5114e4e8faf823085e1a40d73139c"
   license "MIT"
 
   depends_on "node@24"
